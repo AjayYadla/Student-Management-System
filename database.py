@@ -6,7 +6,7 @@ import mysql.connector
 # MySQL database credentials (edit accordingly)
 HOST = "localhost"
 USER = "root"
-PASSWORD = "8@143Too"  # Replace with your MySQL password
+PASSWORD = "password"  # Replace with your MySQL password
 DATABASE = "student_db"
 
 def create_connection():
